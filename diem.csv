@@ -1,0 +1,8713 @@
+No,Login,Grade Details
+1,x,"Test=CSD201_TrialTest
+Student=anhlnhse184416
+PaperNo=1
+Mark=0
+Grade Note=[Q1,f1,Mark=0];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\anhlnhse184416\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=0/10***
+"
+2,AnhVTSE190111,"Test=CSD201_TrialTest
+Student=AnhVTSE190111
+PaperNo=1
+Mark=2.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\AnhVTSE190111\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=2.5/10***
+"
+3,anndse190796,"Test=CSD201_TrialTest
+Student=anndse190796
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\anndse190796\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+4,AnNNSE192555,"Test=CSD201_TrialTest
+Student=AnNNSE192555
+PaperNo=1
+Mark=7.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\AnNNSE192555\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=7.5/10***
+"
+5,AnTQSE196424,"Test=CSD201_TrialTest
+Student=AnTQSE196424
+PaperNo=1
+Mark=2.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\AnTQSE196424\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=2.5/10***
+"
+6,baomnse190501,"Test=CSD201_TrialTest
+Student=baomnse190501
+PaperNo=1
+Mark=2.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\baomnse190501\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=2.5/10***
+"
+7,DanhLNTSE185094,"Test=CSD201_TrialTest
+Student=DanhLNTSE185094
+PaperNo=1
+Mark=2.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\DanhLNTSE185094\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=2.5/10***
+"
+8,datnhtse192964,"Test=CSD201_TrialTest
+Student=datnhtse192964
+PaperNo=1
+Mark=7.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\datnhtse192964\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=7.5/10***
+"
+9,datntse172476,"Test=CSD201_TrialTest
+Student=datntse172476
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\datntse172476\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+10,DUCPVSE181771,"Test=CSD201_TrialTest
+Student=DUCPVSE181771
+PaperNo=1
+Mark=7.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\DUCPVSE181771\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=7.5/10***
+"
+11,dungltse170484,"Test=CSD201_TrialTest
+Student=dungltse170484
+PaperNo=1
+Mark=0
+Grade Note=[Q1,f1,Mark=0];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\dungltse170484\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=0/10***
+"
+12,dungnmse194349,"Test=CSD201_TrialTest
+Student=dungnmse194349
+PaperNo=1
+Mark=7.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\dungnmse194349\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=7.5/10***
+"
+13,gialhse193168,"Test=CSD201_TrialTest
+Student=gialhse193168
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\gialhse193168\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+14,HaoNTKSE193938,"Test=CSD201_TrialTest
+Student=HaoNTKSE193938
+PaperNo=1
+Mark=2.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\HaoNTKSE193938\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=2.5/10***
+"
+15,HaoVHSE182170,"Test=CSD201_TrialTest
+Student=HaoVHSE182170
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\HaoVHSE182170\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+16,HauNTSE172324,"Test=CSD201_TrialTest
+Student=HauNTSE172324
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\HauNTSE172324\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+17,huytgse160995,"Test=CSD201_TrialTest
+Student=huytgse160995
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\huytgse160995\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+18,khaidse193097,"Test=CSD201_TrialTest
+Student=khaidse193097
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\khaidse193097\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+19,khangdndse182375,"Test=CSD201_TrialTest
+Student=khangdndse182375
+PaperNo=1
+Mark=0
+Grade Note=[Q1,f1,Mark=0];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\khangdndse182375\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=0/10***
+"
+20,khangdtse194275,"Test=CSD201_TrialTest
+Student=khangdtse194275
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\khangdtse194275\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+21,khangpvse184350,"Test=CSD201_TrialTest
+Student=khangpvse184350
+PaperNo=1
+Mark=5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\khangpvse184350\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=5/10***
+"
+22,khoahtse183325,"Test=CSD201_TrialTest
+Student=khoahtse183325
+PaperNo=1
+Mark=7.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\khoahtse183325\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=7.5/10***
+"
+23,KinhBGDE181001,"Test=CSD201_TrialTest
+Student=KinhBGDE181001
+PaperNo=1
+Mark=0
+Grade Note=[Q1,f1,Mark=0];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\KinhBGDE181001\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=0/10***
+"
+24,LamCBSE192771,"Test=CSD201_TrialTest
+Student=LamCBSE192771
+PaperNo=1
+Mark=0
+Grade Note=[Q1,f1,Mark=0];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\LamCBSE192771\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=0/10***
+"
+25,MINHLVSE192904,"Test=CSD201_TrialTest
+Student=MINHLVSE192904
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\MINHLVSE192904\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+26,NguyenDNTSE193559,"Test=CSD201_TrialTest
+Student=NguyenDNTSE193559
+PaperNo=1
+Mark=7.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\NguyenDNTSE193559\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=7.5/10***
+"
+27,nguyenvkse192271,"Test=CSD201_TrialTest
+Student=nguyenvkse192271
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\nguyenvkse192271\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+28,nhaltse190165,"Test=CSD201_TrialTest
+Student=nhaltse190165
+PaperNo=1
+Mark=2.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\nhaltse190165\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=2.5/10***
+"
+29,nhanntse172246,"Test=CSD201_TrialTest
+Student=nhanntse172246
+PaperNo=1
+Mark=0
+Grade Note=[Q1,f1,Mark=0];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\nhanntse172246\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=0/10***
+"
+30,nhatpmse182965,"Test=CSD201_TrialTest
+Student=nhatpmse182965
+PaperNo=1
+Mark=2.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\nhatpmse182965\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=2.5/10***
+"
+31,nhatthse180514,"Test=CSD201_TrialTest
+Student=nhatthse180514
+PaperNo=1
+Mark=7.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\nhatthse180514\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=7.5/10***
+"
+32,NhiNMSE193819,"Test=CSD201_TrialTest
+Student=NhiNMSE193819
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\NhiNMSE193819\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+33,phonghdse194181,"Test=CSD201_TrialTest
+Student=phonghdse194181
+PaperNo=1
+Mark=2.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\phonghdse194181\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+Exception in thread ""main"" java.lang.NullPointerException
+at MyStore.purchase(MyStore.java:190)
+at MyStore.f2(MyStore.java:179)
+at Main.main(Main.java:22)
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+Exception in thread ""main"" java.lang.NullPointerException
+at MyStore.purchase(MyStore.java:190)
+at MyStore.f4(MyStore.java:232)
+at Main.main(Main.java:30)
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=2.5/10***
+"
+34,PhongTTSE193947,"Test=CSD201_TrialTest
+Student=PhongTTSE193947
+PaperNo=1
+Mark=7.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\PhongTTSE193947\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=7.5/10***
+"
+35,phucntse183277,"Test=CSD201_TrialTest
+Student=phucntse183277
+PaperNo=1
+Mark=2.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\phucntse183277\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=2.5/10***
+"
+36,PhucNTSE184206,"Test=CSD201_TrialTest
+Student=PhucNTSE184206
+PaperNo=1
+Mark=2.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\PhucNTSE184206\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=2.5/10***
+"
+37,PhuongDNBSE193321,"Test=CSD201_TrialTest
+Student=PhuongDNBSE193321
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\PhuongDNBSE193321\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+38,quanhmse192039,"Test=CSD201_TrialTest
+Student=quanhmse192039
+PaperNo=1
+Mark=2.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\quanhmse192039\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=2.5/10***
+"
+39,quantmse180644,"Test=CSD201_TrialTest
+Student=quantmse180644
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\quantmse180644\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+40,SonNTSE183379,"Test=CSD201_TrialTest
+Student=SonNTSE183379
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\SonNTSE183379\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+41,TanPTDSE193296,"Test=CSD201_TrialTest
+Student=TanPTDSE193296
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\TanPTDSE193296\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+42,thainhse190044,"Test=CSD201_TrialTest
+Student=thainhse190044
+PaperNo=1
+Mark=7.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\thainhse190044\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=7.5/10***
+"
+43,thangbdse161931,"Test=CSD201_TrialTest
+Student=thangbdse161931
+PaperNo=1
+Mark=2.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\thangbdse161931\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=2.5/10***
+"
+44,thangnmqse201753,"Test=CSD201_TrialTest
+Student=thangnmqse201753
+PaperNo=1
+Mark=0
+Grade Note=[Q1,f1,Mark=0]=>-No f1.txt found in the solution output!;[Q1,f2,Mark=0]=>-No f2.txt found in the solution output!;[Q1,f3,Mark=0]=>-No f3.txt found in the solution output!;[Q1,f4,Mark=0]=>-No f4.txt found in the solution output!
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\thangnmqse201753\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+Exception in thread ""main"" java.lang.NullPointerException
+at RequestQueue.enQueue(MyStore.java:89)
+at RequestQueue.loadDataRequest(MyStore.java:73)
+at MyStore.load(MyStore.java:161)
+at MyStore.f1(MyStore.java:165)
+at Main.main(Main.java:18)
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+Exception in thread ""main"" java.lang.NullPointerException
+at RequestQueue.enQueue(MyStore.java:89)
+at RequestQueue.loadDataRequest(MyStore.java:73)
+at MyStore.load(MyStore.java:161)
+at MyStore.f2(MyStore.java:177)
+at Main.main(Main.java:22)
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+Exception in thread ""main"" java.lang.NullPointerException
+at RequestQueue.enQueue(MyStore.java:89)
+at RequestQueue.loadDataRequest(MyStore.java:73)
+at MyStore.load(MyStore.java:161)
+at MyStore.f3(MyStore.java:194)
+at Main.main(Main.java:26)
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+Exception in thread ""main"" java.lang.NullPointerException
+at RequestQueue.enQueue(MyStore.java:89)
+at RequestQueue.loadDataRequest(MyStore.java:73)
+at MyStore.load(MyStore.java:161)
+at MyStore.f4(MyStore.java:211)
+at Main.main(Main.java:30)
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=0/10***
+"
+45,ThangNVSE183913,"Test=CSD201_TrialTest
+Student=ThangNVSE183913
+PaperNo=1
+Mark=2.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\ThangNVSE183913\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=2.5/10***
+"
+46,thanhbtse162065,"Test=CSD201_TrialTest
+Student=thanhbtse162065
+PaperNo=1
+Mark=5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\thanhbtse162065\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=5/10***
+"
+47,thanhndse190751,"Test=CSD201_TrialTest
+Student=thanhndse190751
+PaperNo=1
+Mark=5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\thanhndse190751\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=5/10***
+"
+48,thanhntse193445,"Test=CSD201_TrialTest
+Student=thanhntse193445
+PaperNo=1
+Mark=5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\thanhntse193445\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=5/10***
+"
+49,thinhlhse160085,"Test=CSD201_TrialTest
+Student=thinhlhse160085
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\thinhlhse160085\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+50,toannmse170238,"Test=CSD201_TrialTest
+Student=toannmse170238
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\toannmse170238\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+51,ToanNVSE181848,"Test=CSD201_TrialTest
+Student=ToanNVSE181848
+PaperNo=1
+Mark=2.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\ToanNVSE181848\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=2.5/10***
+"
+52,TrienPTSE182026,"Test=CSD201_TrialTest
+Student=TrienPTSE182026
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\TrienPTSE182026\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+53,TrietNMSE192058,"Test=CSD201_TrialTest
+Student=TrietNMSE192058
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\TrietNMSE192058\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+54,TriNMSE192866,"Test=CSD201_TrialTest
+Student=TriNMSE192866
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\TriNMSE192866\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+55,tructtse171356,"Test=CSD201_TrialTest
+Student=tructtse171356
+PaperNo=1
+Mark=7.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\tructtse171356\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=7.5/10***
+"
+56,tuanltse193485,"Test=CSD201_TrialTest
+Student=tuanltse193485
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\tuanltse193485\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+57,TuanNQSE180667,"Test=CSD201_TrialTest
+Student=TuanNQSE180667
+PaperNo=1
+Mark=0
+Grade Note=[Q1,f1,Mark=0];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\TuanNQSE180667\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=0/10***
+"
+58,tuanpmse180595,"Test=CSD201_TrialTest
+Student=tuanpmse180595
+PaperNo=1
+Mark=2.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\tuanpmse180595\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=2.5/10***
+"
+59,tunmse193851,"Test=CSD201_TrialTest
+Student=tunmse193851
+PaperNo=1
+Mark=7.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\tunmse193851\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=7.5/10***
+"
+60,tuntse193588,"Test=CSD201_TrialTest
+Student=tuntse193588
+PaperNo=1
+Mark=10
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=2.5];[Q1,f3,Mark=2.5];[Q1,f4,Mark=2.5]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\tuntse193588\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+
+
+
+***TOTAL MARK=10/10***
+"
+61,tuyentdse190295,"Test=CSD201_TrialTest
+Student=tuyentdse190295
+PaperNo=1
+Mark=2.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\tuyentdse190295\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=2.5/10***
+"
+62,vietnxse184785,"Test=CSD201_TrialTest
+Student=vietnxse184785
+PaperNo=1
+Mark=2.5
+Grade Note=[Q1,f1,Mark=2.5];[Q1,f2,Mark=0];[Q1,f3,Mark=0];[Q1,f4,Mark=0]
+***Grade Details***
+------------------ Question 1 ------------------
+Question Code: 50
+Solution Folder =StudentSolution\1\vietnxse184785\1
+
+Test Case Code: tc1.txt
+INPUT:
+1
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f1.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=PASSED
+
+=>QUESTION MARK =2.5
+
+Test Case Code: tc2.txt
+INPUT:
+2
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f2.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (E,5) (M,3) (F,10) (D,2)
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc3.txt
+INPUT:
+3
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f3.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Data Fruit: (A,9,1500) (B,3,3000) (C,6,5000) (D,0,400) (E,2,9000) (F,4,7000)
+Request   : Empty
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+Test Case Code: tc4.txt
+INPUT:
+4
+DATA_FILE: data.txt
+Data for test:
+A   B   C   D   E   F
+9   5   6   2   7   4
+1500   3000   5000   400   9000   7000
+B   E	 M   F   D
+2   5   3   10   2
+3200   3000   500   1000   400
+OUTPUT_FILE:
+f4.txt
+CORRECT_OUTPUT_FILE:
+Data Fruit: (A,9,1500) (B,5,3000) (C,6,5000) (D,2,400) (E,7,9000) (F,4,7000)
+Request   : (B,2) (E,5) (M,3) (F,10) (D,2)
+Money     : 51800
+REMOVE_SPACES:
+YES
+CASE_SENSITIVE:
+NO
+MARK:
+2.5
+
+Test case result:
++All output of the solution:
+
+=>Test result=FAILED
+
+=>QUESTION MARK =0
+
+
+
+
+***TOTAL MARK=2.5/10***
+"

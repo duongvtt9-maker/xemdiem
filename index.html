@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Tra cứu điểm</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; max-width: 500px; margin: auto; }
+    input, button { padding: 10px; margin: 8px 0; width: 100%; }
+    button { background: #3498db; color: white; border: none; cursor: pointer; border-radius: 5px; }
+    button:hover { background: #2980b9; }
+    #result { margin-top: 20px; padding: 15px; border-radius: 8px; background: #ecf0f1; }
+  </style>
+</head>
+<body>
+  <h2>Tra cứu điểm</h2>
+  <p>Nhập Login:</p>
+  <input type="text" id="login" placeholder="Nhập Login...">
+  <button onclick="checkLogin()">Xem điểm</button>
+
+  <div id="result"></div>
+
+  <!-- PapaParse (để đọc CSV) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+
+  <script>
+    let data = {};
+
+    // Đọc CSV bằng PapaParse
+    Papa.parse("diem.csv", {
+      download: true,
+      header: true,  // Lấy theo tên cột
+      complete: function(results) {
+        results.data.forEach(row => {
+          if(row.Login && row["Grade details"]) {
+            data[row.Login.trim()] = row["Grade details"].trim();
+          }
+        });
+        console.log("Dữ liệu đã load:", data);
+      }
+    });
+
+    function checkLogin() {
+      const login = document.getElementById("login").value.trim();
+      const result = document.getElementById("result");
+
+      if (data[login]) {
+        result.innerHTML = "<h3>Điểm của bạn:</h3><p>" + data[login] + "</p>";
+      } else {
+        result.innerHTML = "<p style='color:red;'>❌ Không tìm thấy thông tin.</p>";
+      }
+    }
+  </script>
+</body>
+</html>
